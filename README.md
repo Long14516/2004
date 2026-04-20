@@ -159,7 +159,8 @@ npx expo start
 
 ## 🎥 Video demo
 
-![App UI](./src/assets/video.mp4)
+
+[👉 Xem video tại đây](./src/assets/video.mp4)
 
 ---
 
